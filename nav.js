@@ -169,15 +169,15 @@
   document.head.appendChild(favicon);
 })();
 
-// ─── Mobile-only: image lightbox + CV bottom sheet (≤743px) ──────────────
+// ─── Image lightbox (all breakpoints) + mobile-only CV bottom sheet ──────
 (function () {
+  initLightbox();
   if (window.innerWidth <= 743) {
-    initLightbox();
     initCvSheet();
   }
 
   function initLightbox() {
-    const imgs = document.querySelectorAll('.proj-section img, .case-img, .case-carousel-slide img, .case-square img');
+    const imgs = document.querySelectorAll('.proj-section img, .proj-hero-image img, .case-img, .case-carousel-slide img, .case-square img, .carousel-track img');
     if (!imgs.length) return;
 
     const overlay = document.createElement('div');
@@ -195,6 +195,9 @@
       if (e.target === overlay) close();
     });
     closeBtn.addEventListener('click', close);
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') close();
+    });
 
     imgs.forEach(img => {
       img.style.touchAction = 'pinch-zoom';

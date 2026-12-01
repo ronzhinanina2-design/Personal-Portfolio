@@ -1,0 +1,709 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TEXBF72WX8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-TEXBF72WX8');
+</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Performance dashboard for franchise car service owners — Nina Hayden</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>
+(function () {
+  var theme = null;
+  try { theme = localStorage.getItem('nh-theme'); } catch (e) {}
+  if (theme !== 'light' && theme !== 'dark') {
+    theme = (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+  }
+  document.documentElement.setAttribute('data-theme', theme);
+})();
+</script>
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/scenes.css">
+</head>
+<body data-screen-label="Case · FIT Indexes">
+
+<div id="site-nav"></div>
+<div class="back-nav">
+  <a href="/en/index.html" class="back-link">← Back</a>
+</div>
+
+<main class="page case-page">
+
+<div class="case-shell">
+
+  <!-- Top block -->
+  <div class="case-top-grid">
+    <div class="case-h1-col">
+      <h1 class="case-h1">Performance dashboard for franchise car service owners</h1>
+    </div>
+    <div class="case-descriptor-col">
+      <p class="case-descriptor">Owners used to get Excel sheets full of raw numbers. Now they see one overall score, the indexes behind it and how each one changed.</p>
+    </div>
+  </div>
+
+  <div class="case-hero">
+    <img class="case-img" src="fit-indexes-hero.png" alt="Reports overview with the overall performance score and index cards">
+  </div>
+
+  <div class="case-content-grid">
+    <div class="case-role">
+      <div class="case-data-label">Role</div>
+      <p class="case-role-text">I built the component library and the prototypes, and made most of the changes between test rounds. I worked with a design lead. The PM and three developers were on the client's side.</p>
+    </div>
+    <div class="case-facts">
+      <div class="case-fact">
+        <div class="case-data-label">Year</div>
+        <div class="case-fact-value">2024–2025</div>
+      </div>
+      <div class="case-fact">
+        <div class="case-data-label">Platforms</div>
+        <div class="case-fact-value">Desktop · Mobile</div>
+      </div>
+      <div class="case-fact">
+        <div class="case-data-label">Status</div>
+        <div class="case-fact-value">Live at all FIT SERVICE stations in Russia. Every station owner has access, and FIT managers use it too.</div>
+      </div>
+      <div class="case-fact">
+        <div class="case-data-label">Scale</div>
+        <div class="case-fact-value">340+ stations</div>
+      </div>
+      <div class="case-fact">
+        <div class="case-data-label">Testing</div>
+        <div class="case-fact-value">The client's PM ran 5–6 rounds of interviews with 1–2 users each, without the studio.</div>
+      </div>
+      <div class="case-fact">
+        <div class="case-data-label">Feedback</div>
+        <div class="case-fact-value">Positive from station owners and FIT managers, during testing and after launch.</div>
+      </div>
+      <div class="case-fact">
+        <div class="case-data-label">Measurement</div>
+        <div class="case-fact-value">My studio didn't collect usage metrics.</div>
+      </div>
+    </div>
+    <div class="case-task">
+      <h2 class="case-h2">The task</h2>
+      <div class="case-body">
+        <p>FIT SERVICE is a franchise network of car service stations. Owners got their station's numbers as Excel sheets. The sheets were hard to read, especially for owners who had just opened a station. The client wanted one place inside FIT ERP where an owner sees how the station is doing, from equipment and branding to staff satisfaction.</p>
+        <p>The client's PM gave us the structure in Miro, the formulas, mock data, the list of indexes and all texts. The data comes from 1C, and that limits what the system can show. So we followed the Miro structure closely: overall score, indexes, sub-indexes, single indicators. Every level uses the same page template.</p>
+        <p>The PM tested the layouts with users herself. After each round she brought us the feedback, and we revised the layouts.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Task continued: prototype, success criteria, index page, mobile -->
+  <section class="case-section">
+    <div class="case-media">
+      <img class="case-img" src="fit-indexes-prototype.png" alt="Figma prototype canvas with dozens of linked screens and windows" loading="lazy">
+      <p class="case-caption">The clickable prototype for the tests: every index, sub-index and window is linked.</p>
+    </div>
+    <div class="case-body" style="margin-top: 32px;">
+      <p>Success meant an owner reads the charts without help and sees what to fix at the station. The mobile version uses the same page template.</p>
+    </div>
+    <div class="case-media">
+      <img class="case-img" src="fit-indexes-index-page.png" alt="Index page with sub-indexes and a 13-month chart" loading="lazy">
+      <p class="case-caption">An index page: sub-indexes on the left, 13 months of history on the right.</p>
+    </div>
+    <div class="case-row-2">
+      <div class="case-row-2-item">
+        <div class="case-square">
+          <img src="fit-indexes-mobile-01.png" alt="Reports overview on mobile" loading="lazy">
+        </div>
+        <p class="case-caption">The overview on mobile.</p>
+      </div>
+      <div class="case-row-2-item">
+        <div class="case-square">
+          <img src="fit-indexes-mobile-02.png" alt="Index page on mobile" loading="lazy">
+        </div>
+        <p class="case-caption">An index page on mobile.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1. Formulas -->
+  <section class="case-section">
+    <h2 class="case-h2">Formulas are written out with the station's own numbers</h2>
+    <div class="case-body">
+      <p>The client wanted every formula visible. The design lead and I argued against it, because formulas add load for an owner who only wants the result. The client kept the requirement. So we worked on making the formulas easy to follow. Each "How is it calculated?" window shows the formula in words, then the station's real numbers, then the result and where it falls on the scale.</p>
+      <p>I still think the formulas are too much for most owners. The PM had the final word.</p>
+    </div>
+    <div class="case-row-2">
+      <div class="case-row-2-item">
+        <div class="case-square">
+          <img src="fit-indexes-formula-01.png" alt="How is it calculated window for an index: the average of its sub-indexes and the result scale" loading="lazy">
+        </div>
+        <p class="case-caption">An index: the average of its sub-indexes, with the result scale.</p>
+      </div>
+      <div class="case-row-2-item">
+        <div class="case-square">
+          <img src="fit-indexes-formula-02.png" alt="How is it calculated window for a sub-index with the station's indicator values" loading="lazy">
+        </div>
+        <p class="case-caption">A sub-index: the station's own numbers in the same formula.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Charts -->
+  <section class="case-section">
+    <h2 class="case-h2">Charts are light, and only weak months stand out</h2>
+    <div class="case-body">
+      <p>Our first drafts tried solid bars, grey bars with an orange norm line and filled area charts. With many charts on one page, they felt heavy. We made the charts lighter. Bars are pale, and each month has a thin top line. The line turns red only when the month is below the norm. An owner finds weak months without reading every number.</p>
+    </div>
+    <div class="case-carousel-wrap case-carousel-wrap--charts">
+      <div class="case-carousel-stage">
+        <div class="case-carousel-frame">
+          <div class="case-carousel-track">
+            <div class="case-carousel-slide"><img src="fit-indexes-charts-01.png" alt="Early chart draft: solid coloured bars"></div>
+            <div class="case-carousel-slide"><img src="fit-indexes-charts-02.png" alt="Early chart draft: solid bars, alternate colour pass" loading="lazy"></div>
+            <div class="case-carousel-slide"><img src="fit-indexes-charts-03.png" alt="Early chart draft: grey bars with an orange norm line" loading="lazy"></div>
+            <div class="case-carousel-slide"><img src="fit-indexes-charts-04.png" alt="Early chart draft: grey bars with an orange norm line, refined" loading="lazy"></div>
+            <div class="case-carousel-slide"><img src="fit-indexes-charts-05.png" alt="Early chart draft: filled area chart" loading="lazy"></div>
+            <div class="case-carousel-slide"><img src="fit-indexes-charts-06.png" alt="Early chart draft: filled area chart, alternate style" loading="lazy"></div>
+            <div class="case-carousel-slide"><img src="fit-indexes-charts-07.png" alt="Early chart draft: combined bars and area overlay" loading="lazy"></div>
+            <div class="case-carousel-slide"><img src="fit-indexes-charts-08.png" alt="Early chart draft: lighter bars, norm line still solid" loading="lazy"></div>
+            <div class="case-carousel-slide"><img src="fit-indexes-charts-09.png" alt="Early chart draft: pale bars with a thin top line" loading="lazy"></div>
+            <div class="case-carousel-slide"><img src="fit-indexes-charts-10.png" alt="Final chart with pale bars and red lines on weak months" loading="lazy"></div>
+          </div>
+        </div>
+        <button class="case-carousel-arrow case-carousel-arrow--prev" type="button" aria-label="Previous image">
+          <svg width="16" height="16" viewBox="0 0 18 18" fill="none"><path d="M11 14L6 9L11 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="case-carousel-arrow case-carousel-arrow--next" type="button" aria-label="Next image">
+          <svg width="16" height="16" viewBox="0 0 18 18" fill="none"><path d="M7 4L12 9L7 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+      <div class="case-carousel-dots"></div>
+    </div>
+    <p class="case-caption">Early drafts first, the final light chart last.</p>
+  </section>
+
+  <!-- 3. Who it matters to -->
+  <section class="case-section">
+    <h2 class="case-h2">Every benefit says who it matters to</h2>
+    <div class="case-body">
+      <p>Each "Why it matters" window lists what a good score gives the station. We added a tag to every benefit: owner, manager, service advisor or mechanic.</p>
+    </div>
+    <div class="case-row-2">
+      <div class="case-row-2-item">
+        <div class="case-square">
+          <img src="fit-indexes-why-tags-01.png" alt="Why it matters window with role tags on each benefit" loading="lazy">
+        </div>
+        <p class="case-caption">Each benefit has tags for the roles it concerns.</p>
+      </div>
+      <div class="case-row-2-item">
+        <div class="case-square">
+          <img src="fit-indexes-why-tags-02.png" alt="Why it matters window for another sub-index with role tags" loading="lazy">
+        </div>
+        <p class="case-caption">Another sub-index, another set of roles.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Advice -->
+  <section class="case-section">
+    <h2 class="case-h2">Advice that doesn't look like an ad</h2>
+    <div class="case-body">
+      <p>Every page ends with "How to improve": training for each role, orders and regulations. Our first version used bright gradient cards with illustrations, shown as a carousel. In testing, users said it looked like an ad. We made the block calmer, in the same style as the rest of the page.</p>
+    </div>
+    <div class="case-media">
+      <img class="case-img" src="fit-indexes-advice-before.png" alt="First version of the advice block: bright gradient cards with illustrations" loading="lazy">
+      <p class="case-caption">First version: bright cards that users took for an ad.</p>
+    </div>
+    <div class="case-media">
+      <img class="case-img" src="fit-indexes-advice-after.png" alt="Final How to improve block with training links, orders and regulations" loading="lazy">
+      <p class="case-caption">Final version: advice in the same style as the data.</p>
+    </div>
+  </section>
+
+  <!-- 5. Employees -->
+  <section class="case-section">
+    <h2 class="case-h2">Lagging employees get an icon instead of red</h2>
+    <div class="case-body">
+      <p>Some pages show results for each employee. Red would read as a system error. We marked staff below the norm with a small lightning icon next to their name.</p>
+    </div>
+    <div class="case-media">
+      <img class="case-img" src="fit-indexes-employees.png" alt="Per-employee table with sparklines and lightning icons" loading="lazy">
+      <p class="case-caption">The lightning icon marks employees below the norm.</p>
+    </div>
+  </section>
+
+  <!-- 6. Postponed -->
+  <section class="case-section">
+    <h2 class="case-h2">What was postponed</h2>
+    <div class="case-body">
+      <p>The MVP launched with four indexes. The backend team couldn't pull all the needed data from 1C correctly, so the other indexes were postponed. For indexes still in development, we designed a placeholder: a grey card with "Coming soon" and a "What is it?" link.</p>
+    </div>
+    <div class="case-media">
+      <img class="case-img" src="fit-indexes-coming-soon.png" alt="Reports overview with grey Coming soon cards for indexes in development" loading="lazy">
+      <p class="case-caption">Indexes in development appear as grey "Coming soon" cards.</p>
+    </div>
+  </section>
+
+  <!-- 7. What I took away -->
+  <section class="case-section">
+    <h2 class="case-h2">What I took away</h2>
+    <div class="case-body">
+      <p>My first idea was to make the interface brighter. In testing, the bright block stood out and only distracted users from the numbers. In a dashboard, calm design works better.</p>
+    </div>
+  </section>
+
+  <!-- 8. What came next -->
+  <section class="case-section">
+    <h2 class="case-h2">What came next</h2>
+    <div class="case-body">
+      <p>While the MVP was in development, the client came back with one more flow, FLEET INDEX. It shows whether a station is ready to join FIT FLEET. We designed the readiness page with a checklist, the request form, approval messages and an admin view where FIT managers track contracts.</p>
+    </div>
+    <div class="case-carousel-wrap">
+      <div class="case-carousel-stage">
+        <div class="case-carousel-frame">
+          <div class="case-carousel-track">
+            <div class="case-carousel-slide"><img src="fit-indexes-fleet-01.png" alt="FLEET INDEX readiness page with a checklist"></div>
+            <div class="case-carousel-slide"><img src="fit-indexes-fleet-02.png" alt="FLEET INDEX readiness page, not-ready state" loading="lazy"></div>
+            <div class="case-carousel-slide"><img src="fit-indexes-fleet-03.png" alt="FLEET INDEX connection request form" loading="lazy"></div>
+            <div class="case-carousel-slide"><img src="fit-indexes-fleet-04.png" alt="FLEET INDEX approval message after a request" loading="lazy"></div>
+            <div class="case-carousel-slide"><img src="fit-indexes-fleet-05.png" alt="FLEET INDEX admin view with a list of connection requests" loading="lazy"></div>
+            <div class="case-carousel-slide"><img src="fit-indexes-fleet-06.png" alt="FLEET INDEX admin view, a single contract's details" loading="lazy"></div>
+            <div class="case-carousel-slide"><img src="fit-indexes-fleet-07.png" alt="FLEET INDEX admin view, contract status overview" loading="lazy"></div>
+          </div>
+        </div>
+        <button class="case-carousel-arrow case-carousel-arrow--prev" type="button" aria-label="Previous image">
+          <svg width="16" height="16" viewBox="0 0 18 18" fill="none"><path d="M11 14L6 9L11 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="case-carousel-arrow case-carousel-arrow--next" type="button" aria-label="Next image">
+          <svg width="16" height="16" viewBox="0 0 18 18" fill="none"><path d="M7 4L12 9L7 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+      <div class="case-carousel-dots"></div>
+    </div>
+    <p class="case-caption">FLEET INDEX: readiness to join FIT FLEET and the contracts view for FIT managers.</p>
+    <div class="case-body" style="margin-top: 32px;">
+      <p>FIT managers compare stations in a rating table. The table existed before. I added colour-coded index columns and a switch between the general rating, FIT INDEX and FLEET INDEX.</p>
+    </div>
+    <div class="case-carousel-wrap">
+      <div class="case-carousel-stage">
+        <div class="case-carousel-frame">
+          <div class="case-carousel-track">
+            <div class="case-carousel-slide"><img src="fit-indexes-rating-01.png" alt="Station rating table, general view"></div>
+            <div class="case-carousel-slide"><img src="fit-indexes-rating-02.png" alt="Station rating table with colour-coded FIT INDEX columns" loading="lazy"></div>
+            <div class="case-carousel-slide"><img src="fit-indexes-rating-03.png" alt="Station rating table with colour-coded FLEET INDEX columns and connection status" loading="lazy"></div>
+          </div>
+        </div>
+        <button class="case-carousel-arrow case-carousel-arrow--prev" type="button" aria-label="Previous image">
+          <svg width="16" height="16" viewBox="0 0 18 18" fill="none"><path d="M11 14L6 9L11 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="case-carousel-arrow case-carousel-arrow--next" type="button" aria-label="Next image">
+          <svg width="16" height="16" viewBox="0 0 18 18" fill="none"><path d="M7 4L12 9L7 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+      <div class="case-carousel-dots"></div>
+    </div>
+    <p class="case-caption">The station rating with the general view, FIT INDEX and FLEET INDEX columns.</p>
+  </section>
+
+  <!-- More work -->
+  <section class="case-section case-more-work">
+    <h2 class="case-h2">More work</h2>
+    <div class="case-more-grid">
+      <a href="/en/work/fleet-dashboard.html" class="case-card">
+        <div class="case-card-cover is-fill">
+          <img src="../fitfleet-maintenance-thumb.png" alt="" loading="lazy">
+        </div>
+        <div class="case-card-sub">B2B SaaS · 2024</div>
+        <div class="case-card-title">Fleet maintenance automation for 20,000+ companies</div>
+      </a>
+      <a href="/en/work/acro-rnr.html" class="case-card">
+        <div class="case-card-cover is-fill">
+          <img src="../acro-rnr-thumb.png" alt="" loading="lazy">
+        </div>
+        <div class="case-card-sub">B2B platform · 2025</div>
+        <div class="case-card-title">Competition registration and payment system for 15,000 athletes</div>
+      </a>
+      <a href="/en/work/fleet-booking.html" class="case-card">
+        <div class="case-card-cover is-fill">
+          <img src="../fitfleet-thumb.png" alt="" loading="lazy">
+        </div>
+        <div class="case-card-sub">B2B SaaS · 2025</div>
+        <div class="case-card-title">Car service booking redesign for 2,000+ fleet clients</div>
+      </a>
+    </div>
+  </section>
+
+</div>
+
+  <!-- Contact section -->
+  <section class="contact-section" id="contact">
+    <h2 class="reveal">Let's <em style="color: var(--accent)">talk</em></h2>
+    <p class="sub reveal">Reach out if you're building something and want a senior pair of eyes on it. I read everything that comes in.</p>
+    <button type="button" class="btn" data-open-modal="contact">
+      Send a note
+    </button>
+
+    <div class="channels-wrap">
+      <div class="channels">
+        <a class="row" href="mailto:ronzhina.ni@gmail.com" target="_blank" rel="noopener" style="background-color: var(--paper)">
+          <span class="ico">
+            <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 L12 13 L20.5 6.5"/></svg>
+          </span>
+          <div class="meta">
+            <span class="ttl">Email</span>
+          </div>
+        </a>
+        <a class="row" href="https://t.me/NinaRonzhina" target="_blank" rel="noopener" style="background-color: var(--paper)">
+          <span class="ico">
+            <svg viewBox="0 0 24 24"><path d="M21 4 L2 11 L9 14 L12 21 L15 14 Z"/><path d="M9 14 L17 7"/></svg>
+          </span>
+          <div class="meta">
+            <span class="ttl">Telegram</span>
+          </div>
+        </a>
+        <a class="row" href="https://wa.me/79531724433" target="_blank" rel="noopener" style="background-color: var(--paper)">
+          <span class="ico">
+            <svg viewBox="0 0 24 24"><path d="M4 20 L5.5 15.5 A8 8 0 1 1 8.5 18.5 Z"/></svg>
+          </span>
+          <div class="meta">
+            <span class="ttl">WhatsApp</span>
+          </div>
+        </a>
+        <a class="row" href="https://www.linkedin.com/in/nina-ronzhina" target="_blank" rel="noopener" style="background-color: var(--paper)">
+          <span class="ico">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10 V17 M8 7 V7.01 M12 17 V13 a2 2 0 0 1 4 0 V17 M12 10 V17"/></svg>
+          </span>
+          <div class="meta">
+            <span class="ttl">LinkedIn</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Send a note modal -->
+  <div class="modal" id="modal-contact" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-head">
+        <span id="modal-title">Send a note</span>
+        <button class="modal-close" type="button" data-close-modal aria-label="Close">✕</button>
+      </div>
+      <form class="form" id="contact-form">
+        <div class="label-row">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" placeholder="Jane Doe" required>
+        </div>
+        <div class="label-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@company.com" required>
+        </div>
+        <div class="label-row">
+          <label>What are you reaching out about?</label>
+          <div class="pillpick">
+            <input type="radio" id="t1" name="topic" value="freelance" checked>
+            <label for="t1">Freelance project</label>
+            <input type="radio" id="t2" name="topic" value="full-time">
+            <label for="t2">Full-time role</label>
+            <input type="radio" id="t3" name="topic" value="advice">
+            <label for="t3">Advice / chat</label>
+            <input type="radio" id="t4" name="topic" value="other">
+            <label for="t4">Something else</label>
+          </div>
+        </div>
+        <div class="label-row">
+          <label for="msg">A few sentences</label>
+          <textarea id="msg" name="msg" placeholder="What you're working on, your timeline, and anything else I should know." rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn submit">
+          Send note
+        </button>
+        <div class="success" id="success">
+          Thanks — your note is in. I'll reply within two business days, usually faster.
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div>
+      <div class="brand-name" style="font-size: 28px; letter-spacing: -0.02em;">Nina <em>Hayden</em></div>
+      <p class="text-muted" style="margin-top: 12px; max-width: 28ch;">Product designer.</p>
+    </div>
+    <div>
+      <ul>
+        <li><a href="/en/index.html">Work</a></li>
+        <li><a href="/en/index.html#how-i-can-help">How I can help</a></li>
+        <li><a href="/en/index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <ul>
+        <li class="cv-dropdown">
+          <button class="cv-toggle" aria-expanded="false">Download CV <span class="cv-chevron"><svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+          <ul class="cv-menu">
+            <li><a href="../assets/nina-hayden-cv-en.pdf" download>English</a></li>
+            <li><a href="../assets/nina-hayden-cv-ru.pdf" download>Russian</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+    <div class="footer-credits">
+      <span>© 2026 Nina Hayden</span>
+      <span><a href="/en/privacy.html">Privacy</a></span>
+    </div>
+  </footer>
+
+</main>
+
+<script src="/nav.js"></script>
+<script>
+  function openModal(id) {
+    const m = document.getElementById('modal-' + id);
+    if (!m) return;
+    m.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    setTimeout(() => m.querySelector('input, textarea')?.focus(), 200);
+  }
+  function closeAllModals() {
+    document.querySelectorAll('.modal[aria-hidden="false"]').forEach(m => m.setAttribute('aria-hidden', 'true'));
+    document.body.style.overflow = '';
+  }
+  document.querySelectorAll('[data-open-modal]').forEach(b => {
+    b.addEventListener('click', e => { e.preventDefault(); openModal(b.dataset.openModal); });
+  });
+  document.querySelectorAll('[data-close-modal]').forEach(b => {
+    b.addEventListener('click', closeAllModals);
+  });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeAllModals(); });
+  document.getElementById('contact-form')?.addEventListener('submit', async function(e) {
+    e.preventDefault();
+    const data = new FormData(this);
+    try {
+      const res = await fetch('https://formspree.io/f/xqejwlyj', { method: 'POST', body: data, headers: { 'Accept': 'application/json' } });
+      if (res.ok) {
+        document.getElementById('success').classList.add('show');
+        setTimeout(() => { this.querySelectorAll('input[type="text"], input[type="email"], textarea').forEach(el => el.value = ''); }, 100);
+        setTimeout(closeAllModals, 2200);
+      }
+    } catch(err) { console.error('Form error', err); }
+  });
+  const cvToggle = document.querySelector('.cv-toggle');
+  const cvMenu = document.querySelector('.cv-menu');
+  if (cvToggle && cvMenu) {
+    cvToggle.addEventListener('click', e => { e.stopPropagation(); const open = cvMenu.classList.toggle('open'); cvToggle.setAttribute('aria-expanded', open); });
+    document.addEventListener('click', () => { cvMenu.classList.remove('open'); cvToggle.setAttribute('aria-expanded', false); });
+  }
+
+  // Case carousel — new build, replaces the old shared carousel (side-frame bug).
+  // Desktop/tablet: one slide at a time, moved with a transform.
+  // Mobile (<=743px): native horizontal scroll-snap with peeking slides.
+  document.querySelectorAll('.case-carousel-wrap').forEach(wrap => {
+    const track = wrap.querySelector('.case-carousel-track');
+    const slides = Array.from(track.children);
+    const prevBtn = wrap.querySelector('.case-carousel-arrow--prev');
+    const nextBtn = wrap.querySelector('.case-carousel-arrow--next');
+    const dotsWrap = wrap.querySelector('.case-carousel-dots');
+    const total = slides.length;
+    let current = 0;
+    const isMobile = () => window.innerWidth <= 743;
+
+    slides.forEach((_, i) => {
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.className = 'case-carousel-dot' + (i === 0 ? ' is-active' : '');
+      dot.setAttribute('aria-label', 'Go to slide ' + (i + 1));
+      dot.addEventListener('click', () => goTo(i));
+      dotsWrap.appendChild(dot);
+    });
+    const dots = Array.from(dotsWrap.children);
+
+    function setActive(i) {
+      current = i;
+      dots.forEach((d, idx) => d.classList.toggle('is-active', idx === current));
+    }
+
+    function goTo(i) {
+      const index = (i + total) % total;
+      if (isMobile()) {
+        slides[index].scrollIntoView({ behavior: 'smooth', inline: 'start', block: 'nearest' });
+      } else {
+        track.style.transform = 'translateX(-' + (index * 100) + '%)';
+      }
+      setActive(index);
+    }
+
+    prevBtn?.addEventListener('click', () => goTo(current - 1));
+    nextBtn?.addEventListener('click', () => goTo(current + 1));
+
+    wrap.setAttribute('tabindex', '0');
+    wrap.addEventListener('keydown', e => {
+      if (e.key === 'ArrowLeft') goTo(current - 1);
+      if (e.key === 'ArrowRight') goTo(current + 1);
+    });
+
+    // Keep dots synced when the mobile strip is scrolled directly (swipe).
+    let scrollTimer;
+    track.addEventListener('scroll', () => {
+      if (!isMobile()) return;
+      clearTimeout(scrollTimer);
+      scrollTimer = setTimeout(() => {
+        const slideWidth = slides[0].getBoundingClientRect().width + 12;
+        const idx = Math.round(track.scrollLeft / slideWidth);
+        setActive(Math.max(0, Math.min(total - 1, idx)));
+      }, 100);
+    }, { passive: true });
+
+    setActive(0);
+  });
+</script>
+<style>
+.cv-dropdown { position: relative; }
+.cv-toggle { background: none; border: none; padding: 0; font: inherit; color: inherit; cursor: pointer; display: flex; align-items: center; gap: 4px; }
+.cv-toggle:hover { text-decoration: underline; }
+.cv-chevron { font-style: normal; transition: transform 0.2s; display: inline-block; }
+.cv-toggle[aria-expanded="true"] .cv-chevron { transform: rotate(180deg); }
+.cv-menu { display: none; position: absolute; bottom: 100%; left: 0; background: var(--color-paper, #f6f3ec); border: none; border-radius: 8px; padding: 6px; margin-bottom: 6px; min-width: 120px; list-style: none; box-shadow: 0 4px 16px rgba(0,0,0,0.08); }
+
+html[data-theme="dark"] .cv-menu { background: var(--surface); }
+.cv-menu.open { display: block; }
+.cv-menu li { border: none; outline: none; list-style: none; }
+.cv-menu li a { display: block; padding: 6px 10px; border-radius: 5px; text-decoration: none; color: inherit; font-size: 0.9em; border: none; outline: none; -webkit-appearance: none; appearance: none; }
+.cv-menu li a:hover { background: rgba(0,0,0,0.06); }
+.cv-menu li a:focus,
+.cv-menu li a:focus-visible,
+.cv-menu li a:active { outline: none; box-shadow: none; border: none; }
+.cv-menu li + li { border-top: none; }
+
+/* ─── Case page template (fleet-dashboard.html build) ─────────────────── */
+.case-shell { width: 100%; }
+@media (max-width: 743px) {
+  .case-page { padding-left: 20px !important; padding-right: 20px !important; }
+}
+
+/* Typography */
+.case-h1 { font-family: var(--serif); font-weight: 600; font-size: 48px; line-height: 1.1; letter-spacing: -0.03em; margin: 0; }
+.case-descriptor { font-size: 16px; line-height: 1.6; color: var(--ink-2); margin: 0; max-width: 680px; }
+.case-h2 { font-family: var(--serif); font-weight: 500; font-size: 32px; line-height: 1.2; letter-spacing: -0.02em; max-width: 880px; margin: 0 0 24px; }
+.case-body p { font-size: 16px; line-height: 1.6; color: var(--ink-2); max-width: 680px; margin: 0; }
+.case-body p + p { margin-top: 20px; }
+.case-data-label { font-family: var(--mono); font-size: 11px; line-height: 1.4; text-transform: uppercase; letter-spacing: 0.08em; color: #6B6963; }
+.case-fact-value { font-size: 14px; line-height: 1.5; color: var(--ink); margin-top: 4px; }
+.case-caption { font-size: 14px; line-height: 1.5; color: #6B6963; margin-top: 12px; }
+@media (max-width: 743px) {
+  .case-h1 { font-size: 32px; line-height: 1.12; letter-spacing: -0.025em; }
+  .case-h2 { font-size: 24px; line-height: 1.25; }
+}
+
+/* Top block grid */
+.case-top-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 24px; align-items: start; }
+.case-h1-col { grid-column: 1 / 8; }
+.case-descriptor-col { grid-column: 9 / 13; }
+
+.case-hero { margin: 48px 0; }
+.case-hero .case-img { margin: 0; }
+@media (max-width: 743px) {
+  .case-hero { margin: 32px 0; }
+}
+
+.case-content-grid { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 24px; row-gap: 96px; }
+.case-role { grid-column: 1 / 9; grid-row: 1; }
+.case-facts { grid-column: 9 / 13; grid-row: 1 / 3; align-self: start; display: flex; flex-direction: column; gap: 18px; }
+.case-task { grid-column: 1 / 9; grid-row: 2; }
+.case-role .case-data-label { margin-bottom: 8px; }
+.case-role-text { font-size: 16px; line-height: 1.6; color: var(--ink-2); margin: 0; max-width: 680px; }
+
+@media (max-width: 743px) {
+  .case-top-grid { grid-template-columns: 1fr; gap: 24px; }
+  .case-h1-col, .case-descriptor-col { grid-column: 1 / -1; }
+  .case-content-grid { grid-template-columns: 1fr; row-gap: 56px; }
+  .case-role, .case-facts, .case-task { grid-column: 1 / -1; grid-row: auto; }
+}
+
+/* Section rhythm */
+.case-section { margin-top: 120px; }
+@media (max-width: 743px) {
+  .case-section { margin-top: 72px; }
+}
+
+/* Default image container */
+.case-img { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--line); }
+@media (max-width: 743px) {
+  .case-img { border-radius: 12px; }
+}
+.case-media { margin-top: 16px; }
+
+/* Carousel */
+.case-carousel-wrap { margin-top: 16px; }
+.case-carousel-stage { position: relative; }
+.case-carousel-frame { border-radius: 16px; border: 1px solid var(--line); overflow: hidden; aspect-ratio: 16 / 9; }
+.case-carousel-track { display: flex; height: 100%; transition: transform 0.45s cubic-bezier(.4,0,.2,1); }
+.case-carousel-slide { flex: 0 0 100%; height: 100%; background: var(--paper-sunk); display: flex; align-items: center; justify-content: center; }
+.case-carousel-slide img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.case-carousel-arrow {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  width: 44px; height: 44px; border-radius: 50%;
+  background: var(--surface); border: 1px solid var(--line); box-shadow: none;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; z-index: 5; color: var(--ink);
+}
+.case-carousel-arrow--prev { left: -22px; }
+.case-carousel-arrow--next { right: -22px; }
+.case-carousel-dots { display: flex; justify-content: center; gap: 4px; margin-top: 16px; }
+.case-carousel-dot { width: 24px; height: 24px; display: flex; align-items: center; justify-content: center; background: none; border: none; cursor: pointer; padding: 0; }
+.case-carousel-dot::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: color-mix(in srgb, var(--ink) 18%, transparent); transition: background 0.2s, transform 0.2s; }
+.case-carousel-dot.is-active::before { background: color-mix(in srgb, var(--ink) 75%, transparent); transform: scale(1.25); }
+
+/* One-off exception: the charts carousel's slides are all one shared, non-16:9
+   ratio (2880x2254), so the frame is sized to match them exactly instead of
+   the usual 16:9 box — the image fills it edge to edge, no letterboxing. */
+.case-carousel-wrap--charts .case-carousel-frame { aspect-ratio: 2880 / 2254; }
+
+@media (max-width: 743px) {
+  .case-carousel-arrow { display: none; }
+  .case-carousel-frame {
+    border: none; border-radius: 0; overflow: visible; aspect-ratio: auto; background: none;
+    margin-right: calc(-50vw + 50%);
+  }
+  .case-carousel-track {
+    overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
+    gap: 12px; transform: none !important; height: auto; scrollbar-width: none;
+  }
+  .case-carousel-track::-webkit-scrollbar { display: none; }
+  .case-carousel-slide {
+    flex: 0 0 88%; aspect-ratio: 16 / 9; height: auto;
+    border-radius: 12px; border: 1px solid var(--line); overflow: hidden;
+    scroll-snap-align: start;
+  }
+  .case-carousel-wrap--charts .case-carousel-slide { aspect-ratio: 2880 / 2254; }
+  .case-carousel-dots { margin-top: 8px; }
+}
+
+/* Two in a row */
+.case-row-2 { display: flex; gap: 24px; margin-top: 16px; }
+.case-row-2-item { flex: 1 1 0; min-width: 0; }
+.case-square {
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: 16px; padding: 16px;
+}
+.case-square img { width: 100%; height: auto; display: block; }
+@media (max-width: 743px) {
+  .case-row-2 { flex-direction: column; gap: 16px; }
+  .case-square { border-radius: 12px; }
+}
+
+/* More work — the case-card grid itself is shared in the root styles.css */
+.case-more-work .case-h2 { margin-bottom: 48px; }
+html[data-theme="dark"] .case-data-label, html[data-theme="dark"] .case-caption { color: var(--muted); }
+@media (max-width: 743px) {
+  .case-more-work .case-h2 { margin-bottom: 32px; }
+}
+</style>
+</body>
+</html>

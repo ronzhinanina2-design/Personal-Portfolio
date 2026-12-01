@@ -1310,7 +1310,56 @@ html[data-theme="dark"] .modal-card {
   }
 }
 
-/* ─── Mobile-only: lightbox, contact modal, CV sheet, RU heading (≤743px) ─ */
+/* ─── Image lightbox: click/tap to open the full image (all breakpoints) ── */
+.proj-section img,
+.proj-hero-image img,
+.case-img,
+.case-carousel-slide img,
+.case-square img,
+.carousel-track img {
+  cursor: zoom-in;
+}
+.mobile-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  background: var(--surface);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  touch-action: pinch-zoom;
+}
+.mobile-lightbox.open { display: flex; }
+.mobile-lightbox img {
+  max-width: 90%;
+  max-height: 90%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 16px;
+  touch-action: pinch-zoom;
+  transform-origin: center center;
+}
+.mobile-lightbox-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--paper);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--mono);
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+/* ─── Mobile-only: contact modal, CV sheet, RU heading (≤743px) ─────────── */
 @media (max-width: 743px) {
   .display { max-width: 100%; text-wrap: wrap; }
   .hero-break { display: none; }
@@ -1318,47 +1367,6 @@ html[data-theme="dark"] .modal-card {
   .section-title { font-size: 26px; }
   .help-grid { grid-template-columns: 1fr; gap: 36px; margin-top: 24px; }
   #work { padding-top: 64px !important; }
-
-  .proj-section img { cursor: zoom-in; }
-
-  .mobile-lightbox {
-    position: fixed;
-    inset: 0;
-    z-index: 999;
-    background: var(--surface);
-    display: none;
-    align-items: center;
-    justify-content: center;
-    touch-action: pinch-zoom;
-  }
-  .mobile-lightbox.open { display: flex; }
-  .mobile-lightbox img {
-    max-width: 100%;
-    max-height: 100%;
-    width: auto;
-    height: auto;
-    object-fit: contain;
-    touch-action: pinch-zoom;
-    transform-origin: center center;
-  }
-  .mobile-lightbox-close {
-    position: absolute;
-    top: 16px;
-    right: 16px;
-    width: 32px;
-    height: 32px;
-    border-radius: 50%;
-    background: var(--ink);
-    color: var(--paper);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: var(--mono);
-    font-size: 16px;
-    line-height: 1;
-    cursor: pointer;
-    z-index: 1000;
-  }
 
   /* Contact modal — fullscreen */
   #modal-contact { padding: 0; }
